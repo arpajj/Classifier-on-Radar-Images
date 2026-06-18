@@ -12,13 +12,6 @@ This repository implements a three-stream CNN for human activity classification 
 - `evaluate.py` — validation/test evaluation and confusion matrix generation
 - `utils.py` — helpers for checkpoints, metrics, plotting, logging
 
-## Deliverables
-
-- `ONE_PAGER.md` — concise project overview and implementation summary
-- `MODEL_CARD.md` — model architecture, input/output, and training details
-- `requirements.txt` — reproducible dependency list
-- `preprocessing.py` — radar pre-processing functions in runnable form
-
 ## How to run
 
 1. Install dependencies:
